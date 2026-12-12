@@ -75,3 +75,9 @@ After running the fix, an emergency background task is registered:
 * **Desktop Icon:** `Revive_Touchpad`
 
 If the operating system shell ever freezes the cursor, pressing `Ctrl + Alt + T` will instantly power-cycle the I2C host controller, revive the touchpad in 2 seconds, and display a confirmation notification.
+
+---
+
+## License
+
+MIT License — see [LICENSE](LICENSE) for details.
